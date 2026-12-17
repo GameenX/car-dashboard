@@ -31,9 +31,9 @@ struct MapPanel: View {
                                 .frame(width: 20, height: 30)
                         }
                     }
+                    .annotationTitles(.hidden)
                 }
             }
-            .annotationTitles(.hidden)
             .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
             .environment(\.colorScheme, .dark)
             .opacity(location.hasFix ? 1 : 0.35)
