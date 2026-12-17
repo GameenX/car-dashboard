@@ -54,7 +54,7 @@ jobs:
           ls -lh "$GITHUB_WORKSPACE/CarDashboard.ipa"
 
       - name: Subir .ipa
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: CarDashboard-ipa
           path: CarDashboard.ipa
@@ -62,7 +62,7 @@ jobs:
 
       - name: Subir log de compilación
         if: failure()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: xcodebuild-log
           path: ${{ runner.temp }}/xcodebuild.log
